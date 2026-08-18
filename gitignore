@@ -1,0 +1,32 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data / outputs (large, regenerable — don't commit)
+covid19/covid_19_dataset/
+covid19/Slices_CT/
+covid19/Slices_Mask/
+covid19/Test_Predictions_NIfTI/
+brats2020/BraTS2020_training_data/
+brats2020/output/
+brats2020/vis_with_overlay/
+brats2020/vis_without_overlay/
+*.nii.gz
+*.npy
+*.h5
+*.pth
+*.zip
+*.csv
+loss_curves_*.png
+preprocessing_*.png
+results_grid_*.png
+
+# OS
+.DS_Store
+Thumbs.db

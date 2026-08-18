@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+nibabel
+opencv-python
+Pillow
+matplotlib
+h5py
+scikit-learn
+scipy
+gdown
